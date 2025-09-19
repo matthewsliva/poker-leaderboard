@@ -1,0 +1,18 @@
+.leaderboard {
+  font-family: Arial, sans-serif;
+  width: 80%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+.leaderboard th,
+.leaderboard td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.leaderboard th {
+  background-color: #222;
+  color: #fff;
+}
